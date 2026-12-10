@@ -234,7 +234,9 @@ def create_support_bundle() -> Path:
         archive.writestr(
             "README.txt",
             "RCM Tool support bundle. Created locally after explicit user action. "
-            "Review before sharing if desired. The bundle intentionally avoids controller telemetry reports and raw HID captures.\n",
+            "Review before sharing if desired. The bundle intentionally avoids controller telemetry reports and raw HID captures.\n\n"
+            "Safety tip: Never run code or commands that someone posts in a comment, issue or chat, "
+            "even if it claims to fix your problem. Real fixes only come through official releases from The A-Team.\n",
         )
         for path in support_root().glob("*"):
             if not path.is_file():

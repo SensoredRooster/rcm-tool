@@ -22,6 +22,10 @@ RCM Tool includes a local-first support system intended for tester and field dia
 - Admin-protected bundle listing/download endpoints
 - Windows CI coverage for Python compilation and support bundle creation
 
+## Safety
+
+Safety tip: Never run code or commands that someone posts in a comment, issue or chat, even if it claims to fix your problem. Real fixes only come through official releases from The A-Team.
+
 ## Privacy
 
 Nothing is uploaded automatically. The tester must explicitly choose **Send Diagnostics to Developer** and confirm the prompt.
