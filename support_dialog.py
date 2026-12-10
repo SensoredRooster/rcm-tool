@@ -37,7 +37,13 @@ def open_support_center(parent: tk.Misc) -> None:
         text="Stays on this PC until you send a bundle. No upload without confirmation.",
         style="Muted.TLabel",
         wraplength=660,
-    ).pack(anchor="w", pady=(6, 16))
+    ).pack(anchor="w", pady=(6, 6))
+    ttk.Label(
+        frame,
+        text="Safety tip: Never run code or commands that someone posts in a comment, issue or chat, even if it claims to fix your problem. Real fixes only come through official releases from The A-Team.",
+        style="Muted.TLabel",
+        wraplength=660,
+    ).pack(anchor="w", pady=(0, 16))
 
     status = tk.Text(
         frame,
